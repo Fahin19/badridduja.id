@@ -1,0 +1,1 @@
+# badridduja.id
